@@ -2,19 +2,19 @@
  "packs": [
   {
    "id": "nautical",
-   "label": "Nautical: medicine, seamanship, navigation rules, weather, boat systems and every country and island (0.7 GB, 140,202 articles)",
+   "label": "Nautical: medicine, seamanship, navigation rules, weather, boat systems and every country and island (0.7 GB, 140,424 articles)",
    "gb": 0.7,
-   "articles": 140202,
-   "version": "2026-11-10.2",
-   "install_bytes": 2219506301,
+   "articles": 140424,
+   "version": "2026-12-06",
+   "install_bytes": 2222576070,
    "parts": [
     {
-     "url": "https://github.com/Radialholdings/vanillaprep/releases/download/library-nautical-2026-11-10.2/library-nautical.zip.000",
-     "bytes": 650684900,
-     "sha256": "18346c86cda42682d1ce7849054ee4f55e30fa5254ed0e6c890cdc4114a6f10b"
+     "url": "https://github.com/Radialholdings/vanillaprep/releases/download/library-nautical-2026-12-06/library-nautical.zip.000",
+     "bytes": 651436622,
+     "sha256": "52653b5d0e0122743d5cfef447f71892c9969eca76830ecde44aad891bcb3f09"
     }
    ]
   }
  ],
- "signature": "568d10f4dd005560c1c5af1d685b25a4eaeb4ecb896b1f87a103ff108d46dfd2057f7aad85abc0ba1eac361a3c6860710c0daed589d257ebbeee2c20b8fc2300"
+ "signature": "61deffffacf2ecd560e2ae4117d3435dc2936cfc55fc22c077345243a1da56c2f82c1ae50777ef10cbbf60e73b83172a707dbc02c5fc3d0b16d254df47fdd106"
 }
